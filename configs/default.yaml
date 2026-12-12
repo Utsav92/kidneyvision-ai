@@ -1,0 +1,15 @@
+# All paths are relative to the project root.
+seed: 2023
+spacing_zyx: [3.0, 1.5, 1.5]     # target voxel spacing of the training cache (mm)
+hu_window: [-200, 400]
+cohort: {train: 112, val: 24, test: 24}
+paths:
+  clinical: datasets/kits23_repo/dataset/kits23.json
+  labels: datasets/kits23_repo/dataset
+  raw: datasets/raw
+  cache: datasets/cache
+  manifest: manifests/manifest.csv
+  checkpoints: checkpoints
+  experiments: experiments
+  outputs: outputs
+imaging_url: https://huggingface.co/datasets/neheller/KiTS-Challenge-Imaging/resolve/main/images/{case}.nii.gz

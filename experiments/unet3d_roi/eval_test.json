@@ -1,0 +1,7109 @@
+{
+ "model": "unet3d_roi",
+ "localizer": null,
+ "split": "test",
+ "checkpoint_step": 2000,
+ "mask_source": "model prediction",
+ "reference": "KiTS23 expert annotation",
+ "summary": {
+  "n_patients": 24,
+  "regions": {
+   "kidney": {
+    "dice": {
+     "mean": 0.6062971928428759,
+     "ci95": [
+      0.544748495436934,
+      0.6659340408424285
+     ],
+     "median": 0.604308027398079,
+     "n": 24
+    },
+    "iou": {
+     "mean": 0.4528716046546202,
+     "ci95": [
+      0.3858677922199501,
+      0.5202354168072968
+     ],
+     "median": 0.4329891878815405,
+     "n": 24
+    },
+    "precision": {
+     "mean": 0.4688336631237788,
+     "ci95": [
+      0.39948354546895787,
+      0.5383478993499661
+     ],
+     "median": 0.45247340371698264,
+     "n": 24
+    },
+    "recall": {
+     "mean": 0.9249807038488176,
+     "ci95": [
+      0.8974023415232963,
+      0.9451044268595833
+     ],
+     "median": 0.9425383306074062,
+     "n": 24
+    },
+    "hd95": {
+     "mean": 190.7130234013648,
+     "ci95": [
+      167.07436104231994,
+      214.68653809241727
+     ],
+     "median": 185.37426091237893,
+     "n": 24
+    },
+    "assd": {
+     "mean": 60.528529099753605,
+     "ci95": [
+      48.384958252932435,
+      72.59201995829223
+     ],
+     "median": 61.39742036242955,
+     "n": 24
+    },
+    "surface_dice": {
+     "mean": 0.43297448311465025,
+     "ci95": [
+      0.36813417246711955,
+      0.49774786784221736
+     ],
+     "median": 0.40922555050602705,
+     "n": 24
+    },
+    "volume": {
+     "mae_ml": {
+      "mean": 489.9040898908979,
+      "ci95": [
+       378.9757631278427,
+       614.1052054118352
+      ],
+      "median": 436.8664489746094,
+      "n": 24
+     },
+     "rmse_ml": 571.6476832032542,
+     "relative_error": {
+      "mean": 1.2371189028527794,
+      "ci95": [
+       0.9366883687742608,
+       1.580159685110848
+      ],
+      "median": 1.0838201681645292,
+      "n": 24
+     },
+     "bland_altman": {
+      "bias_ml": 489.9040898908979,
+      "loa_ml": [
+       -99.88295206713894,
+       1079.6911318489347
+      ]
+     }
+    },
+    "empty_reference": {
+     "n": 0,
+     "n_false_positive": 0
+    },
+    "missed_entirely": 0
+   },
+   "tumor": {
+    "dice": {
+     "mean": 0.14584692630549423,
+     "ci95": [
+      0.08256380362397878,
+      0.22043958327967922
+     ],
+     "median": 0.0882403792183582,
+     "n": 24
+    },
+    "iou": {
+     "mean": 0.08941596837990061,
+     "ci95": [
+      0.04751408135992752,
+      0.14044026617662186
+     ],
+     "median": 0.046272488687918875,
+     "n": 24
+    },
+    "precision": {
+     "mean": 0.11622816915371775,
+     "ci95": [
+      0.06135930887724274,
+      0.17812426871103815
+     ],
+     "median": 0.048612847738548855,
+     "n": 24
+    },
+    "recall": {
+     "mean": 0.327461876016594,
+     "ci95": [
+      0.21687811806153467,
+      0.4452466849643906
+     ],
+     "median": 0.33292820218255803,
+     "n": 24
+    },
+    "hd95": {
+     "mean": 251.97347847230753,
+     "ci95": [
+      226.41966732146273,
+      277.8514304608677
+     ],
+     "median": 250.63851188293847,
+     "n": 24
+    },
+    "assd": {
+     "mean": 133.6666522938444,
+     "ci95": [
+      116.13595267169644,
+      151.48041049268627
+     ],
+     "median": 127.91771062332958,
+     "n": 24
+    },
+    "surface_dice": {
+     "mean": 0.05983859277886638,
+     "ci95": [
+      0.03542092383663904,
+      0.08648751651353588
+     ],
+     "median": 0.04694568124207718,
+     "n": 24
+    },
+    "volume": {
+     "mae_ml": {
+      "mean": 483.01806318021517,
+      "ci95": [
+       379.7020222780722,
+       598.7188708119111
+      ],
+      "median": 423.871237449646,
+      "n": 24
+     },
+     "rmse_ml": 552.5488374443415,
+     "relative_error": {
+      "mean": 38.7349429963813,
+      "ci95": [
+       16.29891400359379,
+       66.03733876554652
+      ],
+      "median": 6.39924747650122,
+      "n": 24
+     },
+     "bland_altman": {
+      "bias_ml": 411.4162753315702,
+      "loa_ml": [
+       -327.06934857126885,
+       1149.9018992344093
+      ]
+     }
+    },
+    "empty_reference": {
+     "n": 0,
+     "n_false_positive": 0
+    },
+    "missed_entirely": 0
+   },
+   "cyst": {
+    "dice": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "n": 11
+    },
+    "iou": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "n": 11
+    },
+    "precision": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "n": 11
+    },
+    "recall": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "n": 11
+    },
+    "hd95": {
+     "mean": null,
+     "ci95": null,
+     "median": null,
+     "n": 0
+    },
+    "assd": {
+     "mean": null,
+     "ci95": null,
+     "median": null,
+     "n": 0
+    },
+    "surface_dice": {
+     "mean": null,
+     "ci95": null,
+     "median": null,
+     "n": 0
+    },
+    "volume": {
+     "mae_ml": {
+      "mean": 9.816405095875433,
+      "ci95": [
+       1.403311252735353,
+       21.347752920154143
+      ],
+      "median": 1.8912383651733398,
+      "n": 11
+     },
+     "rmse_ml": 19.733112867354375,
+     "relative_error": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "median": 1.0,
+      "n": 11
+     },
+     "bland_altman": {
+      "bias_ml": -9.816405095875433,
+      "loa_ml": [
+       -45.005765402002844,
+       25.37295521025198
+      ]
+     }
+    },
+    "empty_reference": {
+     "n": 13,
+     "n_false_positive": 0
+    },
+    "missed_entirely": 11
+   },
+   "kidney_and_masses": {
+    "dice": {
+     "mean": 0.5020409302840766,
+     "ci95": [
+      0.45745529747858177,
+      0.546517009718633
+     ],
+     "median": 0.4956159881022496,
+     "n": 24
+    },
+    "iou": {
+     "mean": 0.34280635145196303,
+     "ci95": [
+      0.30270182916060573,
+      0.3836828511119586
+     ],
+     "median": 0.32944791921682465,
+     "n": 24
+    },
+    "precision": {
+     "mean": 0.364684216946031,
+     "ci95": [
+      0.32133679645115304,
+      0.40986747503833354
+     ],
+     "median": 0.3627500670958673,
+     "n": 24
+    },
+    "recall": {
+     "mean": 0.8833843619761893,
+     "ci95": [
+      0.823739180251228,
+      0.9314598509483897
+     ],
+     "median": 0.9363529417115541,
+     "n": 24
+    },
+    "hd95": {
+     "mean": 192.76260499497587,
+     "ci95": [
+      170.28098224672405,
+      214.89565608466606
+     ],
+     "median": 178.5163894601895,
+     "n": 24
+    },
+    "assd": {
+     "mean": 72.39505763031394,
+     "ci95": [
+      61.015982356036375,
+      83.38619095501147
+     ],
+     "median": 68.94843377491138,
+     "n": 24
+    },
+    "surface_dice": {
+     "mean": 0.34490654433609036,
+     "ci95": [
+      0.2972279436087732,
+      0.39371530403157395
+     ],
+     "median": 0.2976844217915745,
+     "n": 24
+    },
+    "volume": {
+     "mae_ml": {
+      "mean": 902.9126600629653,
+      "ci95": [
+       686.8438842044694,
+       1120.6947610217271
+      ],
+      "median": 757.9350766329593,
+      "n": 24
+     },
+     "rmse_ml": 1044.9992460292128,
+     "relative_error": {
+      "mean": 1.6956192278261,
+      "ci95": [
+       1.282463493781351,
+       2.138584115358039
+      ],
+      "median": 1.4904833093859686,
+      "n": 24
+     },
+     "bland_altman": {
+      "bias_ml": 896.8211795535253,
+      "loa_ml": [
+       -177.1540591021194,
+       1970.79641820917
+      ]
+     }
+    },
+    "empty_reference": {
+     "n": 0,
+     "n_false_positive": 0
+    },
+    "missed_entirely": 0
+   },
+   "masses": {
+    "dice": {
+     "mean": 0.15522440273074725,
+     "ci95": [
+      0.09042688645031825,
+      0.22739735995719246
+     ],
+     "median": 0.10869827897902898,
+     "n": 24
+    },
+    "iou": {
+     "mean": 0.09452831328041567,
+     "ci95": [
+      0.052282615337983694,
+      0.1443965681881447
+     ],
+     "median": 0.05747290111962357,
+     "n": 24
+    },
+    "precision": {
+     "mean": 0.12330892202399306,
+     "ci95": [
+      0.06837775302811573,
+      0.18492083442563179
+     ],
+     "median": 0.06185313428691952,
+     "n": 24
+    },
+    "recall": {
+     "mean": 0.3439702143055296,
+     "ci95": [
+      0.237482861503404,
+      0.4586094093838917
+     ],
+     "median": 0.34570666569677455,
+     "n": 24
+    },
+    "hd95": {
+     "mean": 237.9231772615772,
+     "ci95": [
+      213.61738003343876,
+      263.1952661565026
+     ],
+     "median": 235.36906154303222,
+     "n": 24
+    },
+    "assd": {
+     "mean": 124.43750279634732,
+     "ci95": [
+      108.9971294417297,
+      140.23352474530768
+     ],
+     "median": 122.9235154066327,
+     "n": 24
+    },
+    "surface_dice": {
+     "mean": 0.06788476963543986,
+     "ci95": [
+      0.04415954534539843,
+      0.09410302740856107
+     ],
+     "median": 0.05103016782414248,
+     "n": 24
+    },
+    "volume": {
+     "mae_ml": {
+      "mean": 478.5188775112722,
+      "ci95": [
+       373.22866309278555,
+       595.7846291527727
+      ],
+      "median": 405.95265631198885,
+      "n": 24
+     },
+     "rmse_ml": 550.5163949224975,
+     "relative_error": {
+      "mean": 28.075835119406758,
+      "ci95": [
+       10.394396069757393,
+       53.37807685681709
+      ],
+      "median": 6.261770627658745,
+      "n": 24
+     },
+     "bland_altman": {
+      "bias_ml": 406.91708966262723,
+      "loa_ml": [
+       -335.46630577618606,
+       1149.3004851014405
+      ]
+     }
+    },
+    "empty_reference": {
+     "n": 0,
+     "n_false_positive": 0
+    },
+    "missed_entirely": 0
+   }
+  },
+  "lesion_detection": {
+   "n_reference_lesions": 29,
+   "sensitivity": 0.5862068965517241,
+   "precision": 0.023192360163710776,
+   "f1": 0.044619422572178484,
+   "false_positives_per_scan": 29.833333333333332,
+   "sensitivity_small_lt40mm": [
+    3,
+    13
+   ],
+   "sensitivity_large_ge40mm": [
+    14,
+    16
+   ],
+   "froc": [
+    {
+     "threshold": 0.1,
+     "sensitivity": 0.7,
+     "fp_per_scan": 60.416666666666664
+    },
+    {
+     "threshold": 0.25,
+     "sensitivity": 0.6333333333333333,
+     "fp_per_scan": 46.833333333333336
+    },
+    {
+     "threshold": 0.5,
+     "sensitivity": 0.5666666666666667,
+     "fp_per_scan": 30.0
+    },
+    {
+     "threshold": 0.75,
+     "sensitivity": 0.5,
+     "fp_per_scan": 19.041666666666668
+    },
+    {
+     "threshold": 0.9,
+     "sensitivity": 0.3333333333333333,
+     "fp_per_scan": 10.416666666666666
+    },
+    {
+     "threshold": 0.97,
+     "sensitivity": 0.1,
+     "fp_per_scan": 1.6666666666666667
+    }
+   ]
+  },
+  "tumor_diameter_mae_mm": {
+   "mean": 369.11486258893564,
+   "ci95": [
+    320.3869717455069,
+    423.81056319605403
+   ],
+   "median": 345.09907720250067,
+   "n": 24
+  },
+  "seconds_per_volume": {
+   "mean": 16.156263560056686,
+   "ci95": [
+    13.270568694422643,
+    19.187074815481896
+   ],
+   "median": 15.540405988693237,
+   "n": 24
+  },
+  "n_scans": 24,
+  "patient_level_dice": {
+   "kidney": {
+    "mean": 0.6062971928428759,
+    "ci95": [
+     0.544748495436934,
+     0.6659340408424285
+    ],
+    "median": 0.604308027398079,
+    "n": 24
+   },
+   "tumor": {
+    "mean": 0.14584692630549423,
+    "ci95": [
+     0.08256380362397878,
+     0.22043958327967922
+    ],
+    "median": 0.0882403792183582,
+    "n": 24
+   },
+   "cyst": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "median": 0.0,
+    "n": 11
+   },
+   "kidney_and_masses": {
+    "mean": 0.5020409302840766,
+    "ci95": [
+     0.45745529747858177,
+     0.546517009718633
+    ],
+    "median": 0.4956159881022496,
+    "n": 24
+   },
+   "masses": {
+    "mean": 0.15522440273074725,
+    "ci95": [
+     0.09042688645031825,
+     0.22739735995719246
+    ],
+    "median": 0.10869827897902898,
+    "n": 24
+   }
+  }
+ },
+ "cases": [
+  {
+   "case_id": "case_00004",
+   "patient_id": "case_00004",
+   "inference_seconds": 10.370049953460693,
+   "regions": {
+    "kidney": {
+     "ref_ml": 430.023193359375,
+     "pred_ml": 641.2582397460938,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.7596125770038814,
+     "iou": 0.612399451107832,
+     "recall": 0.9461801859342843,
+     "precision": 0.6345016716041451,
+     "hd95": 122.9978041913957,
+     "assd": 31.841936980429505,
+     "surface_dice": 0.5366191030867793
+    },
+    "tumor": {
+     "ref_ml": 20.206451416015625,
+     "pred_ml": 278.0570983886719,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.00010231749117511638,
+     "iou": 5.116136293870869e-05,
+     "recall": 0.0007551444213705871,
+     "precision": 5.4876459370841395e-05,
+     "hd95": 264.9114447871219,
+     "assd": 168.5457283245674,
+     "surface_dice": 0.0004091524250149498
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 450.2296447753906,
+     "pred_ml": 919.3153381347656,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6422017837545749,
+     "iou": 0.47297291752996057,
+     "recall": 0.9767506884134717,
+     "precision": 0.47835829256451434,
+     "hd95": 155.68399379337035,
+     "assd": 53.36987882582346,
+     "surface_dice": 0.4275951945506116
+    },
+    "masses": {
+     "ref_ml": 20.206451416015625,
+     "pred_ml": 278.0570983886719,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.00010231749117511638,
+     "iou": 5.116136293870869e-05,
+     "recall": 0.0007551444213705871,
+     "precision": 5.4876459370841395e-05,
+     "hd95": 264.9114447871219,
+     "assd": 168.5457283245674,
+     "surface_dice": 0.0004091524250149498
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 20.206451416015625,
+      "diameter_mm": 42.60045572672903,
+      "detected": false
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 0.461578369140625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1983642578125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.20599365234375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.12969970703125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.251220703125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.141143798828125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.147674560546875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 48.809051513671875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1678466796875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.78363037109375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.179290771484375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.471923828125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 9.43756103515625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.698089599609375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 9.082794189453125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.720977783203125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2593994140625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.1116943359375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.391815185546875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.12969970703125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.2877197265625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 170.4864501953125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.49371337890625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.392364501953125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 7.080078125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.93841552734375,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": []
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 47
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 47
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 29
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 11
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 3
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 42.60045572672903,
+   "diameter_pred_mm": 352.0229141406538
+  },
+  {
+   "case_id": "case_00018",
+   "patient_id": "case_00018",
+   "inference_seconds": 11.49518609046936,
+   "regions": {
+    "kidney": {
+     "ref_ml": 436.18997992141664,
+     "pred_ml": 616.473825920853,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.8102529948322735,
+     "iou": 0.6810296569883333,
+     "recall": 0.9776978386675681,
+     "precision": 0.6917763296448063,
+     "hd95": 143.7233533357428,
+     "assd": 27.89082663416086,
+     "surface_dice": 0.6866257265651377
+    },
+    "tumor": {
+     "ref_ml": 18.369095714930797,
+     "pred_ml": 459.0938534052292,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0,
+     "hd95": 181.8926840668524,
+     "assd": 129.53497349168015,
+     "surface_dice": 0.0
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 454.5590756363474,
+     "pred_ml": 1075.567679326082,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5808655346166574,
+     "iou": 0.4093097227821547,
+     "recall": 0.9776483885051187,
+     "precision": 0.4131761825110793,
+     "hd95": 141.36091831207804,
+     "assd": 41.88296653855952,
+     "surface_dice": 0.5505297766036868
+    },
+    "masses": {
+     "ref_ml": 18.369095714930797,
+     "pred_ml": 459.0938534052292,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0,
+     "hd95": 181.8926840668524,
+     "assd": 129.53497349168015,
+     "surface_dice": 0.0
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 18.369095714930797,
+      "diameter_mm": 38.90493064066054,
+      "detected": false
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 0.10757346036611332,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.4136014079593667,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.172488479552561,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.830294836529119,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8995366944407751,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.141886928624068,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.11128289003391031,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 28.71469505841666,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 385.088876817845,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 31.557972898783067,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.948379176841212,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7993820934102558,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": []
+   },
+   "froc": [
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 29
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 21
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 13
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 7
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 3
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 0
+    }
+   ],
+   "diameter_ref_mm": 38.90493064066054,
+   "diameter_pred_mm": 369.96196808299163
+  },
+  {
+   "case_id": "case_00042",
+   "patient_id": "case_00042",
+   "inference_seconds": 17.308320999145508,
+   "regions": {
+    "kidney": {
+     "ref_ml": 378.060009765625,
+     "pred_ml": 801.1368347167969,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6009603611468969,
+     "iou": 0.4295520616124564,
+     "recall": 0.937219678382222,
+     "precision": 0.4422781045724521,
+     "hd95": 138.15103438158,
+     "assd": 34.60793264240607,
+     "surface_dice": 0.44932030452042243
+    },
+    "tumor": {
+     "ref_ml": 1364.803045654297,
+     "pred_ml": 868.6284545898437,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.3957083199825936,
+     "iou": 0.24665609434457716,
+     "recall": 0.32377837577806623,
+     "precision": 0.5087258091119791,
+     "hd95": 183.52620100432014,
+     "assd": 52.198723373970175,
+     "surface_dice": 0.14307995038203408
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 1742.863055419922,
+     "pred_ml": 1669.7652893066406,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.47561367258272685,
+     "iou": 0.31200337081778107,
+     "recall": 0.465639768755167,
+     "precision": 0.4860242066923344,
+     "hd95": 131.7441959959981,
+     "assd": 38.67838469879937,
+     "surface_dice": 0.29335875885773477
+    },
+    "masses": {
+     "ref_ml": 1364.803045654297,
+     "pred_ml": 868.6284545898437,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.3957083199825936,
+     "iou": 0.24665609434457716,
+     "recall": 0.32377837577806623,
+     "precision": 0.5087258091119791,
+     "hd95": 183.52620100432014,
+     "assd": 52.198723373970175,
+     "surface_dice": 0.14307995038203408
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 1364.786798095703,
+      "diameter_mm": 156.77217512230328,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 448.1172668457031,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.823419189453125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.152838134765625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 9.5978759765625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 357.38942260742186,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.547027587890625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.822607421875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.174993896484375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.359552001953125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.903955078125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 33.879852294921875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.220819091796875,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      0,
+      0.4873181188237393
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 26
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 27
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 11
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 19
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 12
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 0
+    }
+   ],
+   "diameter_ref_mm": 156.77217512230328,
+   "diameter_pred_mm": 340.4303805393118
+  },
+  {
+   "case_id": "case_00054",
+   "patient_id": "case_00054",
+   "inference_seconds": 30.384108066558838,
+   "regions": {
+    "kidney": {
+     "ref_ml": 545.344352722168,
+     "pred_ml": 1399.6601104736328,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5491386305856626,
+     "iou": 0.37849145491228486,
+     "recall": 0.9792684952827302,
+     "precision": 0.3815487343712738,
+     "hd95": 238.14977882210724,
+     "assd": 82.97620458548451,
+     "surface_dice": 0.3800417164686306
+    },
+    "tumor": {
+     "ref_ml": 10.118484497070312,
+     "pred_ml": 797.1620559692383,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0,
+     "hd95": 390.92474483496255,
+     "assd": 231.43802094661842,
+     "surface_dice": 0.0
+    },
+    "cyst": {
+     "ref_ml": 1.1873245239257812,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 556.6501617431641,
+     "pred_ml": 2196.822166442871,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.39640485241018625,
+     "iou": 0.24719758787370893,
+     "recall": 0.9804091212801316,
+     "precision": 0.24842470377050924,
+     "hd95": 260.130295303567,
+     "assd": 104.03513668118468,
+     "surface_dice": 0.25011451896943104
+    },
+    "masses": {
+     "ref_ml": 11.305809020996094,
+     "pred_ml": 797.1620559692383,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0,
+     "hd95": 380.2462694892712,
+     "assd": 224.53379677196398,
+     "surface_dice": 0.0
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 10.118484497070312,
+      "diameter_mm": 31.195484675833395,
+      "detected": false
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 60.372352600097656,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.133514404296875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.6546249389648438,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.8650970458984375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 43.13468933105469,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 11.577606201171875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9250640869140625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.1314620971679688,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.373291015625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.30517578125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5054473876953125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3910064697265625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.11920928955078125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 9.016990661621094,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.5878677368164062,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.27179718017578125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6246566772460938,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.18596649169921875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10967254638671875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 32.973289489746094,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 49.74365234375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.4809112548828125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.5490264892578125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.042160034179688,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.814002990722656,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.3617019653320312,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.115104675292969,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1205673217773438,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.4427642822265625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10013580322265625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.2983551025390625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5006790161132812,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.705718994140625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.0933151245117188,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.152587890625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 9.903907775878906,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.611015319824219,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.421638488769531,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.4863739013671875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.49114227294921875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 8.058547973632812,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.15735626220703125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.171661376953125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1777877807617188,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8392333984375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.4482269287109375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.79290771484375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.678466796875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.400543212890625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 7.290840148925781,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.56402587890625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.14781951904296875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.5619735717773438,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5865097045898438,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.24318695068359375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 34.89494323730469,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9584426879882812,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.7452239990234375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.981529235839844,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 24.15180206298828,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 264.80674743652344,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.413459777832031,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5245208740234375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 67.68226623535156,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.3807754516601562,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.2806396484375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 45.533180236816406,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.3174285888671875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.19550323486328125,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": []
+   },
+   "froc": [
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 134
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 99
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 66
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 45
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 23
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 31.195484675833395,
+   "diameter_pred_mm": 575.4382365845488
+  },
+  {
+   "case_id": "case_00089",
+   "patient_id": "case_00089",
+   "inference_seconds": 12.897944927215576,
+   "regions": {
+    "kidney": {
+     "ref_ml": 458.2647957801819,
+     "pred_ml": 703.2484202384949,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.7520132369441407,
+     "iou": 0.6025811003818162,
+     "recall": 0.9530224898080402,
+     "precision": 0.621027568775327,
+     "hd95": 130.0275704853198,
+     "assd": 32.22603540298048,
+     "surface_dice": 0.597666613755414
+    },
+    "tumor": {
+     "ref_ml": 80.07890367507935,
+     "pred_ml": 503.82856607437134,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.2530971451173172,
+     "iou": 0.14488335422310275,
+     "recall": 0.9227481073286296,
+     "precision": 0.1466623009863709,
+     "hd95": 253.76845125103594,
+     "assd": 118.12085050404168,
+     "surface_dice": 0.17381168978849215
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 538.3436994552612,
+     "pred_ml": 1207.0769863128662,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5954661663728859,
+     "iou": 0.4239600016150088,
+     "recall": 0.9653117195519941,
+     "precision": 0.4305189214306214,
+     "hd95": 137.35085253095085,
+     "assd": 51.166533321365364,
+     "surface_dice": 0.438849651551611
+    },
+    "masses": {
+     "ref_ml": 80.07890367507935,
+     "pred_ml": 503.82856607437134,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.2530971451173172,
+     "iou": 0.14488335422310275,
+     "recall": 0.9227481073286296,
+     "precision": 0.1466623009863709,
+     "hd95": 253.76845125103594,
+     "assd": 118.12085050404168,
+     "surface_dice": 0.17381168978849215
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 80.07890367507935,
+      "diameter_mm": 62.36411161314946,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 4.5943193435668945,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 8.891698837280273,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 8.367929935455322,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9526820182800293,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.4124164581298828,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3216848373413086,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.786202907562256,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.46190643310546875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.5776028633117676,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.754528522491455,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.7898874282836914,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.4063401222229004,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7011079788208008,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.8105082511901855,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.249621868133545,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2969398498535156,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.012592315673828,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2185807228088379,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.4124164581298828,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.30106401443481445,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1671385765075684,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.11960077285766602,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 86.66519451141357,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.31343650817871094,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 23.940775394439697,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 302.231153011322,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.5116162300109863,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6103763580322266,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 12.42198371887207,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 12.875641822814941,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      22,
+      0.8863001162474339
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 57
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 40
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 28
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 11
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 9
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 62.36411161314946,
+   "diameter_pred_mm": 460.8580200982438
+  },
+  {
+   "case_id": "case_00092",
+   "patient_id": "case_00092",
+   "inference_seconds": 13.772490978240967,
+   "regions": {
+    "kidney": {
+     "ref_ml": 438.95928955078125,
+     "pred_ml": 1091.4062805175781,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5195970272928886,
+     "iou": 0.35098350710735,
+     "recall": 0.9057484598317359,
+     "precision": 0.3642884483410755,
+     "hd95": 245.13717859216092,
+     "assd": 77.25607068357951,
+     "surface_dice": 0.33274857589968754
+    },
+    "tumor": {
+     "ref_ml": 489.6955261230469,
+     "pred_ml": 672.185302734375,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.42545278928411107,
+     "iou": 0.2702064354683104,
+     "recall": 0.5047273388085995,
+     "precision": 0.36770027360183577,
+     "hd95": 247.50857251484098,
+     "assd": 71.8349756877518,
+     "surface_dice": 0.12072302528287586
+    },
+    "cyst": {
+     "ref_ml": 1.25079345703125,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 929.9056091308594,
+     "pred_ml": 1763.5915832519531,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5440477370424619,
+     "iou": 0.37367141140830706,
+     "recall": 0.7879246225946138,
+     "precision": 0.4154564657039256,
+     "hd95": 242.07159524934457,
+     "assd": 76.23297681756289,
+     "surface_dice": 0.3020100847254142
+    },
+    "masses": {
+     "ref_ml": 490.9463195800781,
+     "pred_ml": 672.185302734375,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.4254203176370827,
+     "iou": 0.270180240734892,
+     "recall": 0.503944937037093,
+     "precision": 0.36806801800476596,
+     "hd95": 247.50857251484098,
+     "assd": 69.66339454788373,
+     "surface_dice": 0.1222936126559041
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 489.6955261230469,
+      "diameter_mm": 125.6221091473974,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 11.57354736328125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.19775390625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.604278564453125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.934173583984375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.014190673828125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 11.410400390625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.42608642578125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.464508056640625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.234832763671875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.60809326171875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.3447265625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.589447021484375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.11865234375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.980010986328125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.563385009765625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.595733642578125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.206298828125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.135955810546875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 7.4256591796875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.075286865234375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 25.490478515625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6229248046875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8206787109375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.13037109375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.600677490234375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.195281982421875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.324951171875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1087646484375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 263.5985412597656,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.415283203125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 213.55938720703125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 100.05853271484375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.308990478515625,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      28,
+      0.6562118527269147
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 57
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 39
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 32
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 21
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 11
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 3
+    }
+   ],
+   "diameter_ref_mm": 125.6221091473974,
+   "diameter_pred_mm": 499.03055431569015
+  },
+  {
+   "case_id": "case_00099",
+   "patient_id": "case_00099",
+   "inference_seconds": 20.16339612007141,
+   "regions": {
+    "kidney": {
+     "ref_ml": 413.67133233909544,
+     "pred_ml": 1059.315442877262,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5066882055789629,
+     "iou": 0.3393050315894732,
+     "recall": 0.9020990429234339,
+     "precision": 0.35227704410158156,
+     "hd95": 263.0206444493989,
+     "assd": 98.7125454202101,
+     "surface_dice": 0.277522590151308
+    },
+    "tumor": {
+     "ref_ml": 109.08911748320173,
+     "pred_ml": 756.0054553280233,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.10948479105029586,
+     "iou": 0.0579126740329803,
+     "recall": 0.43411616450910756,
+     "precision": 0.06264154436682348,
+     "hd95": 342.7444659107184,
+     "assd": 136.6265511550466,
+     "surface_dice": 0.048128635715069694
+    },
+    "cyst": {
+     "ref_ml": 0.25744481843899136,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 523.0178946407361,
+     "pred_ml": 1815.3208982052856,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.3744976142019121,
+     "iou": 0.2303888431502003,
+     "recall": 0.8371628467111425,
+     "precision": 0.24119765821634512,
+     "hd95": 260.8523127501339,
+     "assd": 101.46636099217227,
+     "surface_dice": 0.21733878461252557
+    },
+    "masses": {
+     "ref_ml": 109.34656230164072,
+     "pred_ml": 756.0054553280233,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.10945221899686611,
+     "iou": 0.0578944473642397,
+     "recall": 0.4330940843009966,
+     "precision": 0.06264154436682348,
+     "hd95": 314.78052423178866,
+     "assd": 127.06321035699126,
+     "surface_dice": 0.04808333714076849
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 109.08911748320173,
+      "diameter_mm": 71.20357539286825,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 14.349424297652908,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.654002445955359,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5823751718085921,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.34178371119351,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.579447112903292,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7023494561296755,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.4021994480026616,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.416553341569881,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 89.23337342806244,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8023280263972449,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.22245231884534206,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.15996571242811114,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.33492821039635773,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10747696303763718,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6748553493060939,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.989359251000327,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.48239660154102265,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.531528697377587,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.11247589155101564,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.15996571242811114,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.5194599707427505,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.22995071161540978,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.12747267709115107,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2222380215210367,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.4221951620561757,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2049560690485174,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.13996999837459725,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.1145467611590942,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.25744481843899136,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2572305211146861,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3199314248562223,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5873741003219707,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.49239445856777964,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.6221523025913145,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3424266031664254,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9273012392317068,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 51.54645136570213,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7773333838303527,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1024780345242587,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3749196385033855,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.13996999837459725,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2049560690485174,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 26.88423754494943,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 484.7560957993373,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 44.42797716265118,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      36,
+      0.5896246965830585
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 67
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 57
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 41
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 16
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 5
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 4
+    }
+   ],
+   "diameter_ref_mm": 71.20357539286825,
+   "diameter_pred_mm": 535.3310418193267
+  },
+  {
+   "case_id": "case_00161",
+   "patient_id": "case_00161",
+   "inference_seconds": 11.490142822265625,
+   "regions": {
+    "kidney": {
+     "ref_ml": 327.16986518859864,
+     "pred_ml": 535.1808937835693,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.7147633880646921,
+     "iou": 0.5561336966493681,
+     "recall": 0.9419827676179653,
+     "precision": 0.5758583287844093,
+     "hd95": 141.98182719096883,
+     "assd": 34.702079636926136,
+     "surface_dice": 0.5746076240595539
+    },
+    "tumor": {
+     "ref_ml": 33.74023414611816,
+     "pred_ml": 146.1001840209961,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.00033754562140039237,
+     "iou": 0.00016880129977000824,
+     "recall": 0.0008995839424266276,
+     "precision": 0.00020774903916069389,
+     "hd95": 231.01367249070486,
+     "assd": 126.30044775497903,
+     "surface_dice": 0.002757881028076761
+    },
+    "cyst": {
+     "ref_ml": 51.814953079223635,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 412.72505241394043,
+     "pred_ml": 681.2810778045655,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6886769550893012,
+     "iou": 0.525177192425685,
+     "recall": 0.9127345265344768,
+     "precision": 0.5529412419876704,
+     "hd95": 137.94195726579048,
+     "assd": 40.9210138702497,
+     "surface_dice": 0.5198194241591682
+    },
+    "masses": {
+     "ref_ml": 85.5551872253418,
+     "pred_ml": 146.1001840209961,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.18939369124439057,
+     "iou": 0.10460235907084449,
+     "recall": 0.2564079822616408,
+     "precision": 0.1501506180533915,
+     "hd95": 204.8941435763461,
+     "assd": 83.07481050109112,
+     "surface_dice": 0.13252782193958665
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 33.74023414611816,
+      "diameter_mm": 54.729247040018585,
+      "detected": false
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 6.4991590118408205,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2102928924560548,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 11.457945251464844,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.44390052795410156,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7056880187988281,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.33549560546875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 14.462810363769531,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10243858337402344,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 24.83187141418457,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 19.12566291809082,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.16693695068359374,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.9083928680419922,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.065018844604492,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 12.436802825927735,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 40.83884857177734,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.8303401184082033,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.2688249206542968,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": []
+   },
+   "froc": [
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 40
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 22
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 17
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 13
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 7
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 54.729247040018585,
+   "diameter_pred_mm": 362.1273160207924
+  },
+  {
+   "case_id": "case_00198",
+   "patient_id": "case_00198",
+   "inference_seconds": 26.514121770858765,
+   "regions": {
+    "kidney": {
+     "ref_ml": 372.7318346500397,
+     "pred_ml": 1191.7363107204437,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.4489161220417092,
+     "iou": 0.28942091941063985,
+     "recall": 0.942118310791605,
+     "precision": 0.2946603902892453,
+     "hd95": 243.26744809748698,
+     "assd": 98.99232338512333,
+     "surface_dice": 0.3053676086125223
+    },
+    "tumor": {
+     "ref_ml": 5.993396043777466,
+     "pred_ml": 435.15756726264954,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.00807427358897813,
+     "iou": 0.004053501333870544,
+     "recall": 0.29715820093980755,
+     "precision": 0.004092740009307285,
+     "hd95": 314.4025387845335,
+     "assd": 200.07240684234898,
+     "surface_dice": 0.007796351668640004
+    },
+    "cyst": {
+     "ref_ml": 39.15354609489441,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 417.87877678871155,
+     "pred_ml": 1626.8938779830933,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.3541657238539168,
+     "iou": 0.21518917729872417,
+     "recall": 0.8665053451136578,
+     "precision": 0.22256780150028851,
+     "hd95": 241.4534402368154,
+     "assd": 110.35090371379317,
+     "surface_dice": 0.23760545190591703
+    },
+    "masses": {
+     "ref_ml": 45.146942138671875,
+     "pred_ml": 435.15756726264954,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.009683337009725219,
+     "iou": 0.004865224308164542,
+     "recall": 0.05150903041825095,
+     "precision": 0.005343984319381651,
+     "hd95": 239.56275453355053,
+     "assd": 153.200529053208,
+     "surface_dice": 0.016804753692734497
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 5.993396043777466,
+      "diameter_mm": 25.47369224478523,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 42.88583993911743,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.13276934623718262,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.072057247161865,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.574507474899292,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.7045438289642334,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.9562582969665527,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3191828727722168,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.37148594856262207,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.14081597328186035,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.8507750034332275,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10192394256591797,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.28833746910095215,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.12740492820739746,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.3974308967590332,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.727806568145752,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.21055340766906738,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10728836059570312,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2950429916381836,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 130.0254464149475,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.6602873802185059,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1703202724456787,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 15.098154544830322,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.443079233169556,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.667456865310669,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2257695198059082,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.9419193267822266,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6638467311859131,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5632638931274414,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3406405448913574,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1850724220275879,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 112.43820190429688,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 25.049149990081787,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6021559238433838,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 24.711191654205322,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10058283805847168,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 34.717172384262085,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.9271671772003174,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.13947486877441406,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.4631450176239014,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5015730857849121,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.5690922737121582,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.646876335144043,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.11399388313293457,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1466443538665771,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      25,
+      0.44887611965523067
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 95
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 79
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 40
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 24
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 9
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 25.47369224478523,
+   "diameter_pred_mm": 664.9631451310887
+  },
+  {
+   "case_id": "case_00219",
+   "patient_id": "case_00219",
+   "inference_seconds": 20.640373945236206,
+   "regions": {
+    "kidney": {
+     "ref_ml": 294.4029370880127,
+     "pred_ml": 869.645133682251,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.47697292729940666,
+     "iou": 0.31317429338511377,
+     "recall": 0.9429583504232074,
+     "precision": 0.319221826425688,
+     "hd95": 238.5270698342622,
+     "assd": 74.42092535114745,
+     "surface_dice": 0.2759504337735536
+    },
+    "tumor": {
+     "ref_ml": 434.05963742065427,
+     "pred_ml": 1210.372706085205,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.3725834704035204,
+     "iou": 0.22894167757771455,
+     "recall": 0.7057651259951645,
+     "precision": 0.25309902739333434,
+     "hd95": 199.93968980666284,
+     "assd": 96.24317300566372,
+     "surface_dice": 0.09347718220708337
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 728.462574508667,
+     "pred_ml": 2080.0178397674563,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.4736220010787908,
+     "iou": 0.31029142284121647,
+     "recall": 0.912990015099412,
+     "precision": 0.31974680417855433,
+     "hd95": 218.32756913513657,
+     "assd": 82.10349310556064,
+     "surface_dice": 0.26579386230237234
+    },
+    "masses": {
+     "ref_ml": 434.05963742065427,
+     "pred_ml": 1210.372706085205,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.3725834704035204,
+     "iou": 0.22894167757771455,
+     "recall": 0.7057651259951645,
+     "precision": 0.25309902739333434,
+     "hd95": 199.93968980666284,
+     "assd": 96.24317300566372,
+     "surface_dice": 0.09347718220708337
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 434.05963742065427,
+      "diameter_mm": 118.45201781177744,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 9.677677368164062,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 7.616121322631836,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.30736724853515623,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6827943878173828,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2788260040283203,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 82.08681468200683,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.45007347106933593,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.016672592163086,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2722395629882812,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.28760792541503905,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.27004408264160157,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.21954803466796874,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.9079550170898436,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.3809571380615235,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5554565277099609,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 19.010664321899416,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3139536895751953,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.040740280151367,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.16246554565429688,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7706136016845703,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.24369831848144533,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7552452392578125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.072616043090821,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.9825187530517578,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 31.748841293334962,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.14709718322753906,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7947638854980469,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 307.58460108947753,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9155153045654297,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.16246554565429688,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.392017135620117,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.13831526184082032,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.477640869140625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 30.646710159301758,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 594.4241083831787,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.22613447570800782,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8979514617919921,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.46568962097168,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 9.77427850341797,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5225243225097657,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2656531219482422,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 74.16332611083985,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      27,
+      0.8261215790174805
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 71
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 72
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 40
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 28
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 14
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 6
+    }
+   ],
+   "diameter_ref_mm": 118.45201781177744,
+   "diameter_pred_mm": 499.8655652402837
+  },
+  {
+   "case_id": "case_00228",
+   "patient_id": "case_00228",
+   "inference_seconds": 20.15552020072937,
+   "regions": {
+    "kidney": {
+     "ref_ml": 713.942563818042,
+     "pred_ml": 1824.1047190715144,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.37846076296606385,
+     "iou": 0.23339599457262056,
+     "recall": 0.6727090944049221,
+     "precision": 0.26329390552074666,
+     "hd95": 262.6897703333396,
+     "assd": 85.83571324695784,
+     "surface_dice": 0.20780703496097627
+    },
+    "tumor": {
+     "ref_ml": 281.1953591866916,
+     "pred_ml": 1177.0127664012105,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.131930075591411,
+     "iou": 0.07062373515444217,
+     "recall": 0.3420780285870499,
+     "precision": 0.08172447815712316,
+     "hd95": 377.30413460176,
+     "assd": 173.24817045033328,
+     "surface_dice": 0.05369195481450351
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 995.1379230047336,
+     "pred_ml": 3001.1174854727246,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.35989986370031657,
+     "iou": 0.21943773781539075,
+     "recall": 0.7226394168961084,
+     "precision": 0.2396193724145628,
+     "hd95": 270.8246418544386,
+     "assd": 101.60409267561876,
+     "surface_dice": 0.17791317135305196
+    },
+    "masses": {
+     "ref_ml": 281.1953591866916,
+     "pred_ml": 1177.0127664012105,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.131930075591411,
+     "iou": 0.07062373515444217,
+     "recall": 0.3420780285870499,
+     "precision": 0.08172447815712316,
+     "hd95": 377.30413460176,
+     "assd": 173.24817045033328,
+     "surface_dice": 0.05369195481450351
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 281.18712297176575,
+      "diameter_mm": 110.48301404767102,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 242.82557925236756,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 64.08873374262016,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 48.423452953749766,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.35488487977561,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 16.206125568997894,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 39.396561395073654,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 42.18314744496911,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10981619901065827,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.5319359761986828,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.12079781891172409,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 7.698115550647144,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.21963239802131654,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2910129273782444,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 14.720861477378742,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.11530700896119117,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 25.243998747575066,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 57.51623423183227,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.30748535722984316,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.792076859845986,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1805241393645762,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7989128478025389,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.23885023284818171,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.864857616172161,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1969965692161753,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.20041456319445133,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.11530700896119117,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.20590537314498425,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.17021510846652033,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 62.63915991567948,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.268377098573103,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 101.65685542416635,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.3116309891743567,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1777787343893098,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.438812402892534,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.16197889354072095,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2107235940925074,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.0542355105023193,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.801040712738023,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 21.43063123692996,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.2841769394216915,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 113.97548754818695,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.0652171304033853,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.378865886586771,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2738679085236357,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.29375833235351084,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 171.85136983177912,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.378865886586771,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 92.10010070526381,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.13727024876332283,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      40,
+      0.4864939973321476
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 2,
+     "fp": 63
+    },
+    {
+     "tp": 1,
+     "n_ref": 2,
+     "fp": 68
+    },
+    {
+     "tp": 1,
+     "n_ref": 2,
+     "fp": 44
+    },
+    {
+     "tp": 1,
+     "n_ref": 2,
+     "fp": 33
+    },
+    {
+     "tp": 0,
+     "n_ref": 2,
+     "fp": 19
+    },
+    {
+     "tp": 0,
+     "n_ref": 2,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 110.48301404767102,
+   "diameter_pred_mm": 554.4238233077539
+  },
+  {
+   "case_id": "case_00233",
+   "patient_id": "case_00233",
+   "inference_seconds": 17.549892902374268,
+   "regions": {
+    "kidney": {
+     "ref_ml": 484.71497540816927,
+     "pred_ml": 1307.9850561512724,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.49306106447038356,
+     "iou": 0.3271937918951549,
+     "recall": 0.9117838633853473,
+     "precision": 0.33789016995258453,
+     "hd95": 194.35975733456098,
+     "assd": 55.3738130827774,
+     "surface_dice": 0.31666201280861833
+    },
+    "tumor": {
+     "ref_ml": 1194.0397680578133,
+     "pred_ml": 830.9929049385274,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.20072179260528628,
+     "iou": 0.11155684083781783,
+     "recall": 0.17020714011445703,
+     "precision": 0.24456778499099724,
+     "hd95": 179.73007829034304,
+     "assd": 63.009957664736255,
+     "surface_dice": 0.08446715091066782
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 1678.7547434659823,
+     "pred_ml": 2138.9779610897995,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.41467147038307484,
+     "iou": 0.2615681624573267,
+     "recall": 0.4715116488246511,
+     "precision": 0.3700610438550555,
+     "hd95": 176.74994783216727,
+     "assd": 53.33923356433839,
+     "surface_dice": 0.25862604323889393
+    },
+    "masses": {
+     "ref_ml": 1194.0397680578133,
+     "pred_ml": 830.9929049385274,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.20072179260528628,
+     "iou": 0.11155684083781783,
+     "recall": 0.17020714011445703,
+     "precision": 0.24456778499099724,
+     "hd95": 179.73007829034304,
+     "assd": 63.009957664736255,
+     "surface_dice": 0.08446715091066782
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 1194.0397680578133,
+      "diameter_mm": 200.53864316053156,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 61.864955712654336,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 9.169652617389966,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.485264091619153,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1455064636891222,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2333594228976488,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3157215721556425,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.490754901569686,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3596480517599058,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.14825186866438866,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.757731773173542,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7604771781488086,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.7261871404395914,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 27.077929271053062,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 19.994784434865604,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7659679880993414,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.9355105075628518,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9663825512937927,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3239577870814419,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.12903403383752346,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 25.683263543617702,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.5340087921709396,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2553226626997805,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5765350448059559,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 113.34404440387567,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 11.261651208543006,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 53.62324997690443,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 11.20399770406241,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 24.563138313708986,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7824404179509402,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 222.69901537868915,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.277340951465139,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.6801878448630714,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.15374267861492158,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 71.91313792212956,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 154.5827725373531,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      23,
+      0.17070271813997245
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 60
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 48
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 40
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 27
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 17
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 200.53864316053156,
+   "diameter_pred_mm": 466.0722047245439
+  },
+  {
+   "case_id": "case_00236",
+   "patient_id": "case_00236",
+   "inference_seconds": 17.79155921936035,
+   "regions": {
+    "kidney": {
+     "ref_ml": 514.4290808105469,
+     "pred_ml": 965.0851538085938,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5990390055746867,
+     "iou": 0.42759149466571544,
+     "recall": 0.8614275212079661,
+     "precision": 0.4591754066168247,
+     "hd95": 126.34582315513465,
+     "assd": 32.44667104427833,
+     "surface_dice": 0.4072208364378503
+    },
+    "tumor": {
+     "ref_ml": 538.5904162597657,
+     "pred_ml": 1788.3382543945313,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.34977639073277006,
+     "iou": 0.21195696678226883,
+     "recall": 0.7555878152884835,
+     "precision": 0.22755893911960803,
+     "hd95": 231.17536855251387,
+     "assd": 118.78382045627414,
+     "surface_dice": 0.14629351047826153
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 1053.0194970703126,
+     "pred_ml": 2753.423408203125,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5142198823828852,
+     "iou": 0.34609420080784764,
+     "recall": 0.9293980921020774,
+     "precision": 0.35543909033667914,
+     "hd95": 165.27437274463475,
+     "assd": 58.81685670638366,
+     "surface_dice": 0.3349172899191493
+    },
+    "masses": {
+     "ref_ml": 538.5904162597657,
+     "pred_ml": 1788.3382543945313,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.34977639073277006,
+     "iou": 0.21195696678226883,
+     "recall": 0.7555878152884835,
+     "precision": 0.22755893911960803,
+     "hd95": 231.17536855251387,
+     "assd": 118.78382045627414,
+     "surface_dice": 0.14629351047826153
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 538.5819177246094,
+      "diameter_mm": 118.35860354534066,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 3.879581298828125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.34843994140625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.52971923828125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 435.29072143554686,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.85542236328125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.60622314453125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 175.307783203125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 129.83637084960938,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 15.16138671875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.637373046875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 471.49873046875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 449.9294482421875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.378184814453125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 61.43166137695312,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.11048095703125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.335692138671875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 13.635899658203124,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.43907958984375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.284700927734375,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      3,
+      0.8357404029914567
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 45
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 37
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 17
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 14
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 10
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 3
+    }
+   ],
+   "diameter_ref_mm": 118.35860354534066,
+   "diameter_pred_mm": 411.22231841914373
+  },
+  {
+   "case_id": "case_00245",
+   "patient_id": "case_00245",
+   "inference_seconds": 27.136866092681885,
+   "regions": {
+    "kidney": {
+     "ref_ml": 371.4875019807663,
+     "pred_ml": 1270.6201982837686,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.38981239775851867,
+     "iou": 0.24209129247789238,
+     "recall": 0.8615551486991707,
+     "precision": 0.2518903527908849,
+     "hd95": 249.32238834130263,
+     "assd": 91.34171132570033,
+     "surface_dice": 0.2332350456089528
+    },
+    "tumor": {
+     "ref_ml": 725.6543141642695,
+     "pred_ml": 1279.113366090643,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6175061473219059,
+     "iou": 0.4466610438272152,
+     "recall": 0.8529931830801766,
+     "precision": 0.48391190309161347,
+     "hd95": 286.5020701088447,
+     "assd": 103.59782663839115,
+     "surface_dice": 0.23058191612640547
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 1097.1418161450358,
+     "pred_ml": 2549.7335643744113,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5527302931876864,
+     "iou": 0.38191243179206963,
+     "recall": 0.918631697666968,
+     "precision": 0.3952841438921168,
+     "hd95": 250.39826418750692,
+     "assd": 96.43423727591572,
+     "surface_dice": 0.2476930509375977
+    },
+    "masses": {
+     "ref_ml": 725.6543141642695,
+     "pred_ml": 1279.113366090643,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6175061473219059,
+     "iou": 0.4466610438272152,
+     "recall": 0.8529931830801766,
+     "precision": 0.48391190309161347,
+     "hd95": 286.5020701088447,
+     "assd": 103.59782663839115,
+     "surface_dice": 0.23058191612640547
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 725.6543141642695,
+      "diameter_mm": 126.08901265785663,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 1.2231076114879764,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 12.165348369402606,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.22004506094526677,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 12.125340176503466,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 163.4963380103974,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 7.375796133762772,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.15779929760236,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 10.625032942785738,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 56.97452441643874,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.21147187675259402,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.4515210341474305,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.0402130153776248,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10002048224784851,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9659120857077943,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.86874933152417,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10287821031207277,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9001843402306368,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.24067341146486,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.328638727385788,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.1665675176389465,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.5007168786746985,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 8.57889964880118,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.634415630257782,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.3231280937358247,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.562972428652176,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.33721191157846075,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.3721191157846073,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.998371206806687,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 16.08329354545404,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 32.84386864212923,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 639.5652562295141,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.20575642062414554,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.185957146653061,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.4805079597466433,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 19.11820074966019,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 52.80509917073557,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.22290278900949098,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.3174126376073763,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.562972428652176,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.5662398016733703,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.946317634215195,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 34.941441041269826,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.17432141191767886,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.917740353572953,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 115.22931100564995,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.329662839778214,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3429273677069092,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8516029631388246,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 13.619931954092744,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2714841661013031,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      30,
+      0.9067818784289838
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 112
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 71
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 51
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 35
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 15
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 126.08901265785663,
+   "diameter_pred_mm": 593.5865469932768
+  },
+  {
+   "case_id": "case_00247",
+   "patient_id": "case_00247",
+   "inference_seconds": 18.270166158676147,
+   "regions": {
+    "kidney": {
+     "ref_ml": 189.80485286712647,
+     "pred_ml": 870.7068586349487,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.34985734544063846,
+     "iou": 0.21201642444304977,
+     "recall": 0.9773928500515303,
+     "precision": 0.2130612665533055,
+     "hd95": 240.5917742163798,
+     "assd": 102.79202176495345,
+     "surface_dice": 0.22691859041748874
+    },
+    "tumor": {
+     "ref_ml": 25.36701488494873,
+     "pred_ml": 411.5217155456543,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.06812272277288729,
+     "iou": 0.035262448384229705,
+     "recall": 0.5866289352670676,
+     "precision": 0.03616097127008216,
+     "hd95": 318.36169107659185,
+     "assd": 170.8250186633813,
+     "surface_dice": 0.04372792141077787
+    },
+    "cyst": {
+     "ref_ml": 0.5527442932128906,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 215.7246120452881,
+     "pred_ml": 1282.2285741806031,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.2829221422589731,
+     "iou": 0.16476954785916526,
+     "recall": 0.9822804186147114,
+     "precision": 0.16526075497947468,
+     "hd95": 239.6905941998475,
+     "assd": 109.37882168711573,
+     "surface_dice": 0.18923010380622837
+    },
+    "masses": {
+     "ref_ml": 25.91975917816162,
+     "pred_ml": 411.5217155456543,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.06803664395222994,
+     "iou": 0.03521632216224481,
+     "recall": 0.5741189503565741,
+     "precision": 0.03616097127008216,
+     "hd95": 248.28863765586613,
+     "assd": 132.99330973527773,
+     "surface_dice": 0.04357827117550528
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 25.36701488494873,
+      "diameter_mm": 45.98318613675653,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 26.976792907714845,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5940206527709961,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.21714954376220702,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1615161895751953,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2099710464477539,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2297119140625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1345968246459961,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 13.17074794769287,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2494527816772461,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6352970123291015,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 7.605617904663086,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.330428504943848,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.38225498199462893,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.6923307418823241,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.14177532196044923,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.40917434692382815,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 22.588936424255373,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.9005071640014648,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.823732566833496,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.4127635955810547,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.1409868240356444,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.0929262161254882,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 8.310905265808106,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.851658058166504,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.611966896057129,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.13998069763183593,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7160551071166992,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8273218154907227,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7375905990600586,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.9866491317749024,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.14177532196044923,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.200427055358887,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.443095588684082,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.796636581420898,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 15.501964950561524,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.7162727355957035,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.780879211425781,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.63218402862549,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2691936492919922,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2512474060058594,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9367938995361328,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.529414176940918,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 83.77665290832519,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10229358673095704,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.12203445434570312,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 13.640939521789551,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 10.787486839294434,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 77.8597764968872,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.18484630584716796,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 47.53421459197998,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.780090713500977,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2476581573486328,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.4618303298950197,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2584259033203125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.22612266540527343,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2494527816772461,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      34,
+      0.7282307996311421
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 87
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 76
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 56
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 33
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 16
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 45.98318613675653,
+   "diameter_pred_mm": 618.065078842611
+  },
+  {
+   "case_id": "case_00263",
+   "patient_id": "case_00263",
+   "inference_seconds": 11.506897211074829,
+   "regions": {
+    "kidney": {
+     "ref_ml": 462.60171463012693,
+     "pred_ml": 800.3277233886719,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6613146980705354,
+     "iou": 0.4940031067177431,
+     "recall": 0.9027136882270009,
+     "precision": 0.5217823746324158,
+     "hd95": 147.6556235719048,
+     "assd": 38.87060858738167,
+     "surface_dice": 0.5092937417592183
+    },
+    "tumor": {
+     "ref_ml": 186.99259838867187,
+     "pred_ml": 393.96755114746094,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.29468968695409875,
+     "iou": 0.17280707487644606,
+     "recall": 0.45778005673721084,
+     "precision": 0.21728054011170148,
+     "hd95": 261.358087055366,
+     "assd": 110.52262000144115,
+     "surface_dice": 0.12627158942309324
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 649.5943130187989,
+     "pred_ml": 1194.2952745361329,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6217063804605939,
+     "iou": 0.4510696209044005,
+     "recall": 0.8823644992521502,
+     "precision": 0.4799306946487761,
+     "hd95": 144.35415991993162,
+     "assd": 50.41559137868965,
+     "surface_dice": 0.4295822820297168
+    },
+    "masses": {
+     "ref_ml": 186.99259838867187,
+     "pred_ml": 393.96755114746094,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.29468968695409875,
+     "iou": 0.17280707487644606,
+     "recall": 0.45778005673721084,
+     "precision": 0.21728054011170148,
+     "hd95": 261.358087055366,
+     "assd": 110.52262000144115,
+     "surface_dice": 0.12627158942309324
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 186.99228707885743,
+      "diameter_mm": 86.94778032765558,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 44.30810327148438,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 23.72149655151367,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.8890279541015624,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10366616821289062,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 10.595740844726562,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 9.421480224609375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.36796820068359376,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.22383175659179688,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.42431527709960937,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.17838052368164062,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.374432830810547,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.9874747314453125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.5257294006347657,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1745719299316406,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3035270690917969,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.08561654663086,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 26.192362548828125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 98.16563510131836,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.8218642578125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1008643798828125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 136.02464425659178,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.4591091003417969,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.13292929077148438,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      17,
+      0.6003598276844608
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 67
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 41
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 23
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 23
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 15
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 2
+    }
+   ],
+   "diameter_ref_mm": 86.94778032765558,
+   "diameter_pred_mm": 434.2076917560053
+  },
+  {
+   "case_id": "case_00422",
+   "patient_id": "case_00422",
+   "inference_seconds": 3.6424288749694824,
+   "regions": {
+    "kidney": {
+     "ref_ml": 282.92281282424926,
+     "pred_ml": 328.7605226898193,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.8773574869125313,
+     "iou": 0.7815110123521338,
+     "recall": 0.9484299775541121,
+     "precision": 0.8161943375105797,
+     "hd95": 90.02799599790433,
+     "assd": 9.791183531019907,
+     "surface_dice": 0.7670069192299788
+    },
+    "tumor": {
+     "ref_ml": 9.115032920837402,
+     "pred_ml": 271.8263485717773,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.022668093739516604,
+     "iou": 0.011463980158185153,
+     "recall": 0.34933530280649927,
+     "precision": 0.011714106458856162,
+     "hd95": 140.34171638236506,
+     "assd": 92.70674456480488,
+     "surface_dice": 0.04836838083378145
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 292.03784574508666,
+     "pred_ml": 600.5868712615967,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6248519936548957,
+     "iou": 0.4543889027012007,
+     "recall": 0.9549418716335109,
+     "precision": 0.46434442767258,
+     "hd95": 99.83246471640645,
+     "assd": 25.66546957436651,
+     "surface_dice": 0.5854297851827303
+    },
+    "masses": {
+     "ref_ml": 9.115032920837402,
+     "pred_ml": 271.8263485717773,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.022668093739516604,
+     "iou": 0.011463980158185153,
+     "recall": 0.34933530280649927,
+     "precision": 0.011714106458856162,
+     "hd95": 140.34171638236506,
+     "assd": 92.70674456480488,
+     "surface_dice": 0.04836838083378145
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 9.115032920837402,
+      "diameter_mm": 32.02338681353103,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 248.4845040512085,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 13.892459087371826,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.4496088790893555,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.44655134201049806,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.20195789337158204,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1548343849182129,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.8386303901672365,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.3098654747009277,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.4622591781616211,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2782530975341797,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.15932233810424803,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      7,
+      0.5125519234242369
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 15
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 15
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 11
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 4
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 2
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 32.02338681353103,
+   "diameter_pred_mm": 274.8506273858951
+  },
+  {
+   "case_id": "case_00434",
+   "patient_id": "case_00434",
+   "inference_seconds": 8.56732177734375,
+   "regions": {
+    "kidney": {
+     "ref_ml": 439.13469360351564,
+     "pred_ml": 554.1286660766601,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.8527466738401874,
+     "iou": 0.7432941394858067,
+     "recall": 0.9643988946354325,
+     "precision": 0.7642647620195688,
+     "hd95": 173.41896434109537,
+     "assd": 28.377186493803894,
+     "surface_dice": 0.7171603644105347
+    },
+    "tumor": {
+     "ref_ml": 1.2942249298095703,
+     "pred_ml": 199.9285272216797,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 5.532733031799383e-05,
+     "iou": 2.7664430458537936e-05,
+     "recall": 0.004301075268817204,
+     "precision": 2.7842744180866465e-05,
+     "hd95": 261.3466349787955,
+     "assd": 199.5643105778153,
+     "surface_dice": 0.0011371617779858858
+    },
+    "cyst": {
+     "ref_ml": 6.821817855834961,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 447.2507363891602,
+     "pred_ml": 754.0571932983398,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.7176379003558719,
+     "iou": 0.5596218888214378,
+     "recall": 0.9637816443880218,
+     "precision": 0.5716437081986092,
+     "hd95": 170.81109576131365,
+     "assd": 47.93168427356453,
+     "surface_dice": 0.582952324445065
+    },
+    "masses": {
+     "ref_ml": 8.116042785644531,
+     "pred_ml": 199.9285272216797,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.03537218387114036,
+     "iou": 0.01800452155912075,
+     "recall": 0.453360768175583,
+     "precision": 0.018404053903552733,
+     "hd95": 190.2191123700429,
+     "assd": 140.93988431877972,
+     "surface_dice": 0.05480537593508305
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 1.2942249298095703,
+      "diameter_mm": 16.958568124606337,
+      "detected": false
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 0.16978004455566406,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.311727294921875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.8007817840576172,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.18647972106933594,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.414281158447266,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6596372222900391,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.0993953704833985,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.194026870727539,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 28.27533561706543,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2997914886474609,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 157.93440734863282,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7292192077636719,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.6421348571777343,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": []
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 33
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 26
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 11
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 6
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 2
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 2
+    }
+   ],
+   "diameter_ref_mm": 16.958568124606337,
+   "diameter_pred_mm": 279.6838608625416
+  },
+  {
+   "case_id": "case_00444",
+   "patient_id": "case_00444",
+   "inference_seconds": 6.4970481395721436,
+   "regions": {
+    "kidney": {
+     "ref_ml": 290.80260025024415,
+     "pred_ml": 614.3810989379883,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6076556936492611,
+     "iou": 0.43642631415062466,
+     "recall": 0.9457274937309775,
+     "precision": 0.44763749207212106,
+     "hd95": 176.3887644901969,
+     "assd": 83.34236878683659,
+     "surface_dice": 0.35561921130526114
+    },
+    "tumor": {
+     "ref_ml": 2.898785514831543,
+     "pred_ml": 237.26900390625,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.0013674896713968675,
+     "iou": 0.0006842126625729875,
+     "recall": 0.056649063850216036,
+     "precision": 0.0006920983483483484,
+     "hd95": 202.578120548194,
+     "assd": 149.5867052029922,
+     "surface_dice": 0.0006304073735924525
+    },
+    "cyst": {
+     "ref_ml": 1.8912383651733398,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 295.592624130249,
+     "pred_ml": 851.6501028442383,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.4932494887079048,
+     "iou": 0.32735976195881616,
+     "recall": 0.9571904748453434,
+     "precision": 0.3322238126985372,
+     "hd95": 180.28283108821168,
+     "assd": 95.9858604172917,
+     "surface_dice": 0.28520850019087257
+    },
+    "masses": {
+     "ref_ml": 4.790023880004883,
+     "pred_ml": 237.26900390625,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.001356805298439674,
+     "iou": 0.000678863191807617,
+     "recall": 0.03428239395700174,
+     "precision": 0.0006920983483483484,
+     "hd95": 202.48182492378515,
+     "assd": 147.6266305576597,
+     "surface_dice": 0.0006210249052401653
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 0.4174919128417969,
+      "diameter_mm": 10.813209113533679,
+      "detected": false
+     },
+     {
+      "volume_ml": 0.80158447265625,
+      "diameter_mm": 12.81566391003908,
+      "detected": false
+     },
+     {
+      "volume_ml": 1.679709129333496,
+      "diameter_mm": 19.031885797312707,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 15.541832275390625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.6061137008666995,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1586469268798828,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1363806915283203,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.15308036804199218,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.10298133850097656,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.13814754486084,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.8270092010498047,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6624205017089844,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 102.81295009613036,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.716694450378418,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 51.361246757507324,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1216616058349609,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.16421348571777344,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 49.95290737152099,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3284269714355469,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2602366256713867,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      2,
+      13,
+      0.1781132075471698
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 3,
+     "fp": 21
+    },
+    {
+     "tp": 1,
+     "n_ref": 3,
+     "fp": 21
+    },
+    {
+     "tp": 1,
+     "n_ref": 3,
+     "fp": 18
+    },
+    {
+     "tp": 0,
+     "n_ref": 3,
+     "fp": 9
+    },
+    {
+     "tp": 0,
+     "n_ref": 3,
+     "fp": 6
+    },
+    {
+     "tp": 0,
+     "n_ref": 3,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 84.03489659555247,
+   "diameter_pred_mm": 322.5302330572468
+  },
+  {
+   "case_id": "case_00496",
+   "patient_id": "case_00496",
+   "inference_seconds": 6.894762277603149,
+   "regions": {
+    "kidney": {
+     "ref_ml": 396.75375,
+     "pred_ml": 746.9015625,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.623805741294976,
+     "iou": 0.45328320282484463,
+     "recall": 0.899069952079848,
+     "precision": 0.47758552520098657,
+     "hd95": 148.3081673408447,
+     "assd": 45.81213098650106,
+     "surface_dice": 0.44183322724379376
+    },
+    "tumor": {
+     "ref_ml": 61.7315625,
+     "pred_ml": 485.724375,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.10835803566382911,
+     "iou": 0.05728252899160805,
+     "recall": 0.480477470499795,
+     "precision": 0.06106472420701555,
+     "hd95": 226.50676038476203,
+     "assd": 120.78478707898881,
+     "surface_dice": 0.05475987536154932
+    },
+    "cyst": {
+     "ref_ml": 2.098125,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 460.5834375,
+     "pred_ml": 1232.6259375,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.4960849127119911,
+     "iou": 0.32986231530303667,
+     "recall": 0.9118604324542173,
+     "precision": 0.3407260870656472,
+     "hd95": 148.1487850102052,
+     "assd": 61.663890732259866,
+     "surface_dice": 0.3589248507585802
+    },
+    "masses": {
+     "ref_ml": 63.8296875,
+     "pred_ml": 485.724375,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.10794433896119184,
+     "iou": 0.05705135487500744,
+     "recall": 0.4646838510685173,
+     "precision": 0.06106472420701555,
+     "hd95": 177.39363009984322,
+     "assd": 109.23436082112411,
+     "surface_dice": 0.0542745163211323
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 61.7315625,
+      "diameter_mm": 60.81940479813988,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 38.930625,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.140625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 72.6328125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.796875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.7240625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1925,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3909375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 321.2071875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.135,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 44.02125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.344375,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      0,
+      0.5893101617725126
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 29
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 25
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 11
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 8
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 4
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 1
+    }
+   ],
+   "diameter_ref_mm": 60.81940479813988,
+   "diameter_pred_mm": 313.4793653496192
+  },
+  {
+   "case_id": "case_00510",
+   "patient_id": "case_00510",
+   "inference_seconds": 30.21128487586975,
+   "regions": {
+    "kidney": {
+     "ref_ml": 410.07888885498045,
+     "pred_ml": 1310.899901550293,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.46402901454411727,
+     "iou": 0.302107929731753,
+     "recall": 0.9736956886428452,
+     "precision": 0.3045938485534504,
+     "hd95": 297.48734577266606,
+     "assd": 115.38316319866617,
+     "surface_dice": 0.29253971677811275
+    },
+    "tumor": {
+     "ref_ml": 153.36734490966796,
+     "pred_ml": 892.1518176269532,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.13138996852540882,
+     "iou": 0.07031427976533124,
+     "recall": 0.4478486927556469,
+     "precision": 0.076988426826161,
+     "hd95": 306.2911413263901,
+     "assd": 157.54266647940955,
+     "surface_dice": 0.04576272676908466
+    },
+    "cyst": {
+     "ref_ml": 2.769093566894531,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 566.215327331543,
+     "pred_ml": 2203.051719177246,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.39597735289860864,
+     "iou": 0.24686518835265464,
+     "recall": 0.9683304050720374,
+     "precision": 0.24887455546332418,
+     "hd95": 292.5365456102195,
+     "assd": 122.54819772699507,
+     "surface_dice": 0.2575601321278477
+    },
+    "masses": {
+     "ref_ml": 156.1364384765625,
+     "pred_ml": 892.1518176269532,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.13104289689269727,
+     "iou": 0.07011551879645987,
+     "recall": 0.4399060565193404,
+     "precision": 0.076988426826161,
+     "hd95": 299.12295290047774,
+     "assd": 155.01353618522387,
+     "surface_dice": 0.04554464977267059
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 153.36674670410156,
+      "diameter_mm": 108.922414342464,
+      "detected": true
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 9.315855285644531,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 10.027719909667969,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 21.61496173095703,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.747359375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 8.132006469726562,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.17168499755859376,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2789635009765625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.052841796875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7064807739257812,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.114656677246094,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 8.651847106933594,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.3322037963867188,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.48634112548828123,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.17048858642578124,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.4687943725585937,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 18.4821591796875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1902293701171875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3349951171875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 57.29971838378906,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8153541870117188,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3619143676757812,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 24.35593963623047,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.91884375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1304088134765625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 9.828517456054687,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 7.045066955566406,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 69.15435809326172,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.4749752197265625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.0396812744140624,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 309.39431176757813,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.3495517578125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.161117919921875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.620738586425781,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 47.547771240234376,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 256.510546875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.4685946655273439,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2005985717773437,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.4703892822265625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.5154544067382814,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.49292138671875,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      26,
+      0.6173272290789046
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 108
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 65
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 38
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 25
+    },
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 15
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 4
+    }
+   ],
+   "diameter_ref_mm": 108.922414342464,
+   "diameter_pred_mm": 739.7940608313953
+  },
+  {
+   "case_id": "case_00564",
+   "patient_id": "case_00564",
+   "inference_seconds": 22.216570138931274,
+   "regions": {
+    "kidney": {
+     "ref_ml": 434.6038125,
+     "pred_ml": 893.08125,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6152277923967379,
+     "iou": 0.44428086368195,
+     "recall": 0.9397395127545044,
+     "precision": 0.45730931536184416,
+     "hd95": 212.7269743687659,
+     "assd": 78.82061416004453,
+     "surface_dice": 0.41123026457420375
+    },
+    "tumor": {
+     "ref_ml": 2.653875,
+     "pred_ml": 782.9055,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.00024059288962085138,
+     "iou": 0.00012031091778610724,
+     "recall": 0.03560830860534125,
+     "precision": 0.00012070422292345628,
+     "hd95": 215.94914042224093,
+     "assd": 157.26313701558416,
+     "surface_dice": 0.00202998027112924
+    },
+    "cyst": {
+     "ref_ml": 0.183375,
+     "pred_ml": 0.0,
+     "ref_empty": false,
+     "pred_empty": true,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "kidney_and_masses": {
+     "ref_ml": 437.4410625,
+     "pred_ml": 1675.98675,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.39049506215391494,
+     "iou": 0.2426181200018521,
+     "recall": 0.9433077913210308,
+     "precision": 0.24620812933037806,
+     "hd95": 209.8024442768369,
+     "assd": 88.18252972046474,
+     "surface_dice": 0.2919378809298183
+    },
+    "masses": {
+     "ref_ml": 2.83725,
+     "pred_ml": 782.9055,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.00024053674055535352,
+     "iou": 0.0001202828364983948,
+     "recall": 0.03330689928628073,
+     "precision": 0.00012070422292345628,
+     "hd95": 215.9218319193936,
+     "assd": 156.99597661578295,
+     "surface_dice": 0.002028847677920431
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 1.7319375,
+      "diameter_mm": 19.347157413945855,
+      "detected": false
+     },
+     {
+      "volume_ml": 0.9219375,
+      "diameter_mm": 15.923645939294179,
+      "detected": false
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 10.117125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 8.740125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 97.2354375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 5.5681875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.269125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.99025,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.278125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.111625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.304875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.59625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.149625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5821875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.943875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.345375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3931875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 12.9729375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.365625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 15.2836875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.3316875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.532125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2964375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.98125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.5028125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.18675,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.30825,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.142875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.115875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 153.5383125,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.264375,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 450.8870625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.491625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1861875,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8060625,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5175,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": []
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 2,
+     "fp": 95
+    },
+    {
+     "tp": 1,
+     "n_ref": 2,
+     "fp": 70
+    },
+    {
+     "tp": 0,
+     "n_ref": 2,
+     "fp": 39
+    },
+    {
+     "tp": 0,
+     "n_ref": 2,
+     "fp": 20
+    },
+    {
+     "tp": 0,
+     "n_ref": 2,
+     "fp": 17
+    },
+    {
+     "tp": 0,
+     "n_ref": 2,
+     "fp": 4
+    }
+   ],
+   "diameter_ref_mm": 159.93612006047914,
+   "diameter_pred_mm": 502.87436303713076
+  },
+  {
+   "case_id": "case_00584",
+   "patient_id": "case_00584",
+   "inference_seconds": 8.935446739196777,
+   "regions": {
+    "kidney": {
+     "ref_ml": 316.84811303643335,
+     "pred_ml": 390.27045402295425,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.84557598101106,
+     "iou": 0.7324656860064527,
+     "recall": 0.9435474781628628,
+     "precision": 0.7660360525232192,
+     "hd95": 117.77992476509431,
+     "assd": 23.449603820635836,
+     "surface_dice": 0.632107327463051
+    },
+    "tumor": {
+     "ref_ml": 13.463143264551745,
+     "pred_ml": 389.66336268211245,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.008659254994020463,
+     "iou": 0.004348454685988189,
+     "recall": 0.1296419098143236,
+     "precision": 0.004479219172432754,
+     "hd95": 129.60322980449268,
+     "assd": 85.92159271629302,
+     "surface_dice": 0.008219782644673691
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 330.31125630098506,
+     "pred_ml": 779.9338167050668,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.5638264794651999,
+     "iou": 0.3925893851985539,
+     "recall": 0.9475692379768276,
+     "precision": 0.40130685286935286,
+     "hd95": 116.15251348862559,
+     "assd": 45.129391580626134,
+     "surface_dice": 0.43234340779675867
+    },
+    "masses": {
+     "ref_ml": 13.463143264551745,
+     "pred_ml": 389.66336268211245,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.008659254994020463,
+     "iou": 0.004348454685988189,
+     "recall": 0.1296419098143236,
+     "precision": 0.004479219172432754,
+     "hd95": 129.60322980449268,
+     "assd": 85.92159271629302,
+     "surface_dice": 0.008219782644673691
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 11.665676745588604,
+      "diameter_mm": 42.386165142073565,
+      "detected": true
+     },
+     {
+      "volume_ml": 1.023722653184306,
+      "diameter_mm": 20.944253106174635,
+      "detected": false
+     },
+     {
+      "volume_ml": 0.7737438657788359,
+      "diameter_mm": 12.840053043885687,
+      "detected": false
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 19.28705382351014,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6770258825564816,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8362385626302036,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7529123001617135,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.3020577014482764,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.4700284946016686,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6323868133769333,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.6604885231010744,
+      "matched": true,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.13094126959334149,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.15474877315576718,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 351.63980355497324,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.42258318823305663,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 3.538390216965523,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6695860376932234,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.2960209751795504,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 4.1335778060261665,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": [
+     [
+      0,
+      7,
+      0.2436643124221022
+     ]
+    ]
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 3,
+     "fp": 27
+    },
+    {
+     "tp": 1,
+     "n_ref": 3,
+     "fp": 17
+    },
+    {
+     "tp": 1,
+     "n_ref": 3,
+     "fp": 16
+    },
+    {
+     "tp": 1,
+     "n_ref": 3,
+     "fp": 8
+    },
+    {
+     "tp": 0,
+     "n_ref": 3,
+     "fp": 6
+    },
+    {
+     "tp": 0,
+     "n_ref": 3,
+     "fp": 0
+    }
+   ],
+   "diameter_ref_mm": 171.7474886289922,
+   "diameter_pred_mm": 309.5326793292956
+  },
+  {
+   "case_id": "case_00585",
+   "patient_id": "case_00585",
+   "inference_seconds": 13.338425159454346,
+   "regions": {
+    "kidney": {
+     "ref_ml": 389.02489771039563,
+     "pred_ml": 763.3513482479825,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.6542734995088074,
+     "iou": 0.4861860855604734,
+     "recall": 0.9690501091723087,
+     "precision": 0.49385465875215534,
+     "hd95": 235.02557822314137,
+     "assd": 67.4210276420817,
+     "surface_dice": 0.4562830048605567
+    },
+    "tumor": {
+     "ref_ml": 3.4619011649243476,
+     "pred_ml": 372.9631038932559,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0,
+     "hd95": 299.682844350968,
+     "assd": 173.72644645515263,
+     "surface_dice": 0.0
+    },
+    "cyst": {
+     "ref_ml": 0.0,
+     "pred_ml": 0.0,
+     "ref_empty": true,
+     "pred_empty": true
+    },
+    "kidney_and_masses": {
+     "ref_ml": 392.48679887531995,
+     "pred_ml": 1136.3144521412385,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.49514706349250814,
+     "iou": 0.3290335231306126,
+     "recall": 0.9643400138217001,
+     "precision": 0.333086254723808,
+     "hd95": 234.52672861589014,
+     "assd": 80.17787724883308,
+     "surface_dice": 0.3424227331113849
+    },
+    "masses": {
+     "ref_ml": 3.4619011649243476,
+     "pred_ml": 372.9631038932559,
+     "ref_empty": false,
+     "pred_empty": false,
+     "dice": 0.0,
+     "iou": 0.0,
+     "recall": 0.0,
+     "precision": 0.0,
+     "hd95": 299.682844350968,
+     "assd": 173.72644645515263,
+     "surface_dice": 0.0
+    }
+   },
+   "lesions": {
+    "refs": [
+     {
+      "volume_ml": 3.4619011649243476,
+      "diameter_mm": 24.01521926918652,
+      "detected": false
+     }
+    ],
+    "preds": [
+     {
+      "volume_ml": 1.2120223047508334,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.1727381612189056,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 11.534911922717,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.4390088141211308,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.327656941599853,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7880286363044288,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.6238560037410061,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.25411068344599336,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.2526830953367462,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.563948244207888,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.770897578993463,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.1363601349607342,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 47.09898690028209,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 11.883243421373306,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.19557957096686004,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 44.35801773052756,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.17559333743739988,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.21699339260556735,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.39544190626146153,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 22.251815858835382,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 1.850154189584311,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.17416574932815274,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.8237183390356076,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 2.125678694669012,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 17.169602189915516,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 193.86218247143572,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 6.491243132746807,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.7409182286992727,
+      "matched": false,
+      "confidence": null
+     },
+     {
+      "volume_ml": 0.5610421269341314,
+      "matched": false,
+      "confidence": null
+     }
+    ],
+    "matches": []
+   },
+   "froc": [
+    {
+     "tp": 1,
+     "n_ref": 1,
+     "fp": 65
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 41
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 28
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 17
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 10
+    },
+    {
+     "tp": 0,
+     "n_ref": 1,
+     "fp": 0
+    }
+   ],
+   "diameter_ref_mm": 24.01521926918652,
+   "diameter_pred_mm": 452.5802441893524
+  }
+ ]
+}

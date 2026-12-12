@@ -1,0 +1,192 @@
+{
+ "torch_mps": {
+  "load_s": 0.06935462500041467,
+  "first_patch_s": 0.11987508300080663,
+  "patch_median_ms": 13.861104500392685,
+  "patch_p95_ms": 15.384256549532438,
+  "full_volume_s": 2.5421033749989874,
+  "volume_shape": [
+   85,
+   240,
+   312
+  ],
+  "case": "case_00004",
+  "peak_rss_gb": 1.020182528
+ },
+ "KidneySegmenter25D.mlpackage:CPU_ONLY": {
+  "load_s": 0.7085045000003447,
+  "first_patch_s": 0.041711124998982996,
+  "patch_median_ms": 13.04452099975606,
+  "patch_p95_ms": 15.61581455107443,
+  "full_volume_s": 2.2159330419999606,
+  "volume_shape": [
+   85,
+   240,
+   312
+  ],
+  "case": "case_00004",
+  "peak_rss_gb": 1.046986752,
+  "logit_max_abs_diff": 0.09972810745239258,
+  "patch_voxel_agreement": 0.9999847412109375,
+  "volume_dice_vs_torch": {
+   "kidney": 0.999661635331156,
+   "tumor": 0.9917564996829423,
+   "cyst": 0.9887892376681614
+  },
+  "package_mb": 12.124773
+ },
+ "KidneySegmenter25D.mlpackage:CPU_AND_GPU": {
+  "load_s": 0.6506131249989267,
+  "first_patch_s": 0.17006491699976323,
+  "patch_median_ms": 6.00016649968893,
+  "patch_p95_ms": 7.679758299036621,
+  "full_volume_s": 0.8056905409994215,
+  "volume_shape": [
+   85,
+   240,
+   312
+  ],
+  "case": "case_00004",
+  "peak_rss_gb": 1.055113216,
+  "logit_max_abs_diff": 0.031629204750061035,
+  "patch_voxel_agreement": 1.0,
+  "volume_dice_vs_torch": {
+   "kidney": 0.9999264446275156,
+   "tumor": 0.997778483021263,
+   "cyst": 0.9988901220865705
+  },
+  "package_mb": 12.124773
+ },
+ "KidneySegmenter25D.mlpackage:CPU_AND_NE": {
+  "load_s": 1.0397456669998064,
+  "first_patch_s": 0.006748207999407896,
+  "patch_median_ms": 2.807854500133544,
+  "patch_p95_ms": 3.3009189000949837,
+  "full_volume_s": 0.6150316669991298,
+  "volume_shape": [
+   85,
+   240,
+   312
+  ],
+  "case": "case_00004",
+  "peak_rss_gb": 1.018363904,
+  "logit_max_abs_diff": 0.05903059244155884,
+  "patch_voxel_agreement": 0.9999847412109375,
+  "volume_dice_vs_torch": {
+   "kidney": 0.9998308313535699,
+   "tumor": 0.9949012109623965,
+   "cyst": 0.9955555555555555
+  },
+  "package_mb": 12.124773
+ },
+ "KidneySegmenter25D.mlpackage:ALL": {
+  "load_s": 0.6037197499990725,
+  "first_patch_s": 0.06738362500072981,
+  "patch_median_ms": 3.905999999915366,
+  "patch_p95_ms": 4.268124999543942,
+  "full_volume_s": 0.743211249999149,
+  "volume_shape": [
+   85,
+   240,
+   312
+  ],
+  "case": "case_00004",
+  "peak_rss_gb": 1.048363008,
+  "logit_max_abs_diff": 0.031629204750061035,
+  "patch_voxel_agreement": 1.0,
+  "volume_dice_vs_torch": {
+   "kidney": 0.9999264446275156,
+   "tumor": 0.997778483021263,
+   "cyst": 0.9988901220865705
+  },
+  "package_mb": 12.124773
+ },
+ "KidneySegmenter25D_fp32.mlpackage:CPU_ONLY": {
+  "load_s": 0.5793210419997195,
+  "first_patch_s": 0.040621500000270316,
+  "patch_median_ms": 23.446416499609768,
+  "patch_p95_ms": 39.124918600009536,
+  "full_volume_s": 4.168781416999991,
+  "volume_shape": [
+   85,
+   240,
+   312
+  ],
+  "case": "case_00004",
+  "peak_rss_gb": 1.075740672,
+  "logit_max_abs_diff": 5.245208740234375e-05,
+  "patch_voxel_agreement": 1.0,
+  "volume_dice_vs_torch": {
+   "kidney": 1.0,
+   "tumor": 1.0,
+   "cyst": 1.0
+  },
+  "package_mb": 24.188843
+ },
+ "KidneySegmenter25D_fp32.mlpackage:CPU_AND_GPU": {
+  "load_s": 0.596172249999654,
+  "first_patch_s": 0.14079495900114125,
+  "patch_median_ms": 5.722521000279812,
+  "patch_p95_ms": 7.061856250220441,
+  "full_volume_s": 1.1057204580010875,
+  "volume_shape": [
+   85,
+   240,
+   312
+  ],
+  "case": "case_00004",
+  "peak_rss_gb": 1.067548672,
+  "logit_max_abs_diff": 2.86102294921875e-06,
+  "patch_voxel_agreement": 1.0,
+  "volume_dice_vs_torch": {
+   "kidney": 1.0,
+   "tumor": 1.0,
+   "cyst": 1.0
+  },
+  "package_mb": 24.188843
+ },
+ "KidneySegmenter25D_fp32.mlpackage:CPU_AND_NE": {
+  "load_s": 0.68949212500047,
+  "first_patch_s": 0.030892417000359274,
+  "patch_median_ms": 26.841020499887236,
+  "patch_p95_ms": 30.142893750416984,
+  "full_volume_s": 4.930424125001082,
+  "volume_shape": [
+   85,
+   240,
+   312
+  ],
+  "case": "case_00004",
+  "peak_rss_gb": 1.085587456,
+  "logit_max_abs_diff": 5.245208740234375e-05,
+  "patch_voxel_agreement": 1.0,
+  "volume_dice_vs_torch": {
+   "kidney": 1.0,
+   "tumor": 1.0,
+   "cyst": 1.0
+  },
+  "package_mb": 24.188843
+ },
+ "KidneySegmenter25D_fp32.mlpackage:ALL": {
+  "load_s": 0.6771159170002647,
+  "first_patch_s": 0.06242904200007615,
+  "patch_median_ms": 6.265875000281085,
+  "patch_p95_ms": 7.562908150430303,
+  "full_volume_s": 1.151613082998665,
+  "volume_shape": [
+   85,
+   240,
+   312
+  ],
+  "case": "case_00004",
+  "peak_rss_gb": 1.07413504,
+  "logit_max_abs_diff": 2.86102294921875e-06,
+  "patch_voxel_agreement": 1.0,
+  "volume_dice_vs_torch": {
+   "kidney": 1.0,
+   "tumor": 1.0,
+   "cyst": 1.0
+  },
+  "package_mb": 24.188843
+ }
+}

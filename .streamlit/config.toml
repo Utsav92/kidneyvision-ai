@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#39d0c0"
+backgroundColor = "#0b0f14"
+secondaryBackgroundColor = "#111821"
+textColor = "#cdd9e5"
+[server]
+maxUploadSize = 1024
+address = "localhost"
+[browser]
+gatherUsageStats = false

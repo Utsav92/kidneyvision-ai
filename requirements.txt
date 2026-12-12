@@ -1,0 +1,26 @@
+# Python 3.12, Apple Silicon. torch is pinned for coremltools compatibility.
+torch==2.7.0
+torchvision==0.22.0
+coremltools==9.0
+scikit-learn==1.5.1
+monai
+nibabel
+SimpleITK
+pydicom
+numpy
+pandas
+scipy
+scikit-image
+einops
+trimesh
+matplotlib
+plotly
+streamlit
+tqdm
+pyyaml
+pytest
+psutil
+xgboost
+shap
+captum
+pyradiomics @ git+https://github.com/AIM-Harvard/pyradiomics.git

@@ -1,0 +1,259 @@
+{
+ "model": "unet3d",
+ "temperature": 1.6600116309261255,
+ "fitted_on": "val",
+ "sampling": "foreground-enriched voxels",
+ "test_uncalibrated": {
+  "ece": 0.06108325320705768,
+  "brier": 0.16777292715101957,
+  "reliability": [
+   {
+    "confidence": 0.3171478807926178,
+    "accuracy": 0.24528301886792453,
+    "n": 53
+   },
+   {
+    "confidence": 0.376150906085968,
+    "accuracy": 0.2754569190600522,
+    "n": 766
+   },
+   {
+    "confidence": 0.4374121129512787,
+    "accuracy": 0.32459425717852686,
+    "n": 2403
+   },
+   {
+    "confidence": 0.5051091909408569,
+    "accuracy": 0.35872078088877474,
+    "n": 7786
+   },
+   {
+    "confidence": 0.5666857361793518,
+    "accuracy": 0.3933264887063655,
+    "n": 9740
+   },
+   {
+    "confidence": 0.6335490942001343,
+    "accuracy": 0.43416666666666665,
+    "n": 9600
+   },
+   {
+    "confidence": 0.7009157538414001,
+    "accuracy": 0.5045786698732773,
+    "n": 10811
+   },
+   {
+    "confidence": 0.7681326866149902,
+    "accuracy": 0.5679391658345495,
+    "n": 13019
+   },
+   {
+    "confidence": 0.8346763253211975,
+    "accuracy": 0.6413592348363334,
+    "n": 16833
+   },
+   {
+    "confidence": 0.9023336172103882,
+    "accuracy": 0.6986534855974093,
+    "n": 23468
+   },
+   {
+    "confidence": 0.995000422000885,
+    "accuracy": 0.9652677804840722,
+    "n": 385521
+   }
+  ]
+ },
+ "test_calibrated": {
+  "ece": 0.022195433483645315,
+  "brier": 0.1550974125119598,
+  "reliability": [
+   {
+    "confidence": 0.31579139828681946,
+    "accuracy": 0.24295774647887325,
+    "n": 284
+   },
+   {
+    "confidence": 0.37348610162734985,
+    "accuracy": 0.30985915492957744,
+    "n": 2769
+   },
+   {
+    "confidence": 0.438077837228775,
+    "accuracy": 0.3996722964456768,
+    "n": 7934
+   },
+   {
+    "confidence": 0.5014994740486145,
+    "accuracy": 0.4207650273224044,
+    "n": 15189
+   },
+   {
+    "confidence": 0.5669259428977966,
+    "accuracy": 0.49874506991753315,
+    "n": 16734
+   },
+   {
+    "confidence": 0.6337282061576843,
+    "accuracy": 0.589977093692385,
+    "n": 17899
+   },
+   {
+    "confidence": 0.6997069120407104,
+    "accuracy": 0.6564270152505447,
+    "n": 18360
+   },
+   {
+    "confidence": 0.7671981453895569,
+    "accuracy": 0.697805778839887,
+    "n": 18412
+   },
+   {
+    "confidence": 0.8345237374305725,
+    "accuracy": 0.7582255763655608,
+    "n": 21731
+   },
+   {
+    "confidence": 0.9049802422523499,
+    "accuracy": 0.8680531781353418,
+    "n": 35052
+   },
+   {
+    "confidence": 0.9851237535476685,
+    "accuracy": 0.9911956908941272,
+    "n": 325636
+   }
+  ]
+ },
+ "uncertainty_vs_dice": {
+  "spearman": -0.6396869263419159,
+  "entropy_threshold_from_val": 0.47800307012644694,
+  "tumor_dice_all": 0.4529602196290752,
+  "tumor_dice_retained": 0.5616764289391674,
+  "tumor_dice_flagged": 0.2717665374455882,
+  "n_flagged": 9,
+  "n_total": 24,
+  "cases": [
+   {
+    "case_id": "case_00004",
+    "tumor_dice": 0.0,
+    "mass_entropy": 0.46210650021414945
+   },
+   {
+    "case_id": "case_00018",
+    "tumor_dice": 0.06558558558558558,
+    "mass_entropy": 0.5373198756365722
+   },
+   {
+    "case_id": "case_00042",
+    "tumor_dice": 0.7646607141372113,
+    "mass_entropy": 0.481896711228999
+   },
+   {
+    "case_id": "case_00054",
+    "tumor_dice": 0.4447079750963534,
+    "mass_entropy": 0.5436249334922376
+   },
+   {
+    "case_id": "case_00089",
+    "tumor_dice": 0.8715861033160744,
+    "mass_entropy": 0.35431887465458056
+   },
+   {
+    "case_id": "case_00092",
+    "tumor_dice": 0.7779939628321844,
+    "mass_entropy": 0.32483191389458965
+   },
+   {
+    "case_id": "case_00099",
+    "tumor_dice": 0.7005804474010304,
+    "mass_entropy": 0.4618509249825999
+   },
+   {
+    "case_id": "case_00161",
+    "tumor_dice": 0.0,
+    "mass_entropy": 0.5192855283367691
+   },
+   {
+    "case_id": "case_00198",
+    "tumor_dice": 0.48945147679324896,
+    "mass_entropy": 0.38971744914937734
+   },
+   {
+    "case_id": "case_00219",
+    "tumor_dice": 0.9013651252889044,
+    "mass_entropy": 0.2852173926231139
+   },
+   {
+    "case_id": "case_00228",
+    "tumor_dice": 0.46987694377398803,
+    "mass_entropy": 0.4087960292962873
+   },
+   {
+    "case_id": "case_00233",
+    "tumor_dice": 0.6235985166729437,
+    "mass_entropy": 0.39784077190714173
+   },
+   {
+    "case_id": "case_00236",
+    "tumor_dice": 0.5770296979418399,
+    "mass_entropy": 0.4294743893468648
+   },
+   {
+    "case_id": "case_00245",
+    "tumor_dice": 0.9177430068639753,
+    "mass_entropy": 0.39353990728420846
+   },
+   {
+    "case_id": "case_00247",
+    "tumor_dice": 0.24900872323552736,
+    "mass_entropy": 0.5099059007231805
+   },
+   {
+    "case_id": "case_00263",
+    "tumor_dice": 0.8458441033215522,
+    "mass_entropy": 0.3245115590235745
+   },
+   {
+    "case_id": "case_00422",
+    "tumor_dice": 0.4052401746724891,
+    "mass_entropy": 0.606562221781665
+   },
+   {
+    "case_id": "case_00434",
+    "tumor_dice": 0.0,
+    "mass_entropy": 0.4105318808054638
+   },
+   {
+    "case_id": "case_00444",
+    "tumor_dice": 0.009071029399854215,
+    "mass_entropy": 0.43432231556761863
+   },
+   {
+    "case_id": "case_00496",
+    "tumor_dice": 0.7601740465830561,
+    "mass_entropy": 0.3269270667664795
+   },
+   {
+    "case_id": "case_00510",
+    "tumor_dice": 0.48083197389885807,
+    "mass_entropy": 0.3141911928732877
+   },
+   {
+    "case_id": "case_00564",
+    "tumor_dice": 0.003134796238244514,
+    "mass_entropy": 0.5788836414885964
+   },
+   {
+    "case_id": "case_00584",
+    "tumor_dice": 0.02611625947767481,
+    "mass_entropy": 0.6010200894742609
+   },
+   {
+    "case_id": "case_00585",
+    "tumor_dice": 0.4874446085672083,
+    "mass_entropy": 0.5622384916148361
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+.venv/
+datasets/
+outputs/
+checkpoints/
+coreml/packages/
+experiments/**/*.log
+experiments/*.log
+__pycache__/
+*.nii
+*.nii.gz
+*.dcm
+.pytest_cache/
+.DS_Store
+*.partial
+experiments/queue.pid
